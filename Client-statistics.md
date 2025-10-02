@@ -30,5 +30,5 @@ Known issues:
 Initial takeaways
 * Go ecosystem is by far largest as expected. sigstore-go 1.1.3 is the only known good Go client and that is still below 1% of all Go clients (release was only a week ago, not yet used by released cosign)
 * sigstore-python users typically upgrade quickly but 4.0.0 (released 2 weeks ago) is still below 10%: Possibly there are large library users that have not upgraded yet
-* Pre-2.0 sigstore-java releases used `Google-HTTP-Java-Client` but those are already the minority: 2.0 uptake looks good
+* Pre-2.0 sigstore-java releases do not use a unique user-agent but those are already the minority: 2.0 uptake looks good
 

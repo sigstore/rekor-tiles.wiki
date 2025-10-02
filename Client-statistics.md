@@ -13,7 +13,7 @@ Client versions known to support rekor v2 and related components (SigningConfig 
 These graphs are based on parsing the user-agent header from requests to `timestamp.json` in the TUF repository. The assumption here is that clients (whether signing or verifying) make that request when starting up.
 
 The graphs are useful but there are significant caveats:
-* Majority of signing is done by clients that do not access the TUF repository (`chainguard-catalog-syncer`, `apko-builder`, `terraform-provider-cosign`)
+* Majority of signing is done by clients that might not access the TUF repository (`chainguard-catalog-syncer`, `apko-builder`, `terraform-provider-cosign`)
 * Client user agent bugs are common
 * Caching trusted root (so avoiding some TUF requests) could affect the results significantly
 

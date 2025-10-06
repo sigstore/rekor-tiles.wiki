@@ -26,6 +26,7 @@ The graphs are useful but there are significant caveats:
 Known issues:
 * cosign does not have a unique user-agent: Current release use `go-http-client`, next release will use `sigstore-go`
 * sigstore-js does not have a unique user-agent: currently it uses `make-fetch-happen`
+* "GitHub" is actually "GitHub CLI": should change the regex to allow whitespace (I mistakenly thought sigstore-go sometimes uses a space instead of slash to separate name and version but this does not seem to be the case) 
 
 Initial takeaways
 * Go ecosystem is by far largest as expected. sigstore-go 1.1.3 is the only known good Go client and that is still below 1% of all Go clients (release was only a week ago, not yet used by released cosign)

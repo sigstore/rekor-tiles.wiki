@@ -8,7 +8,7 @@ Client versions known to support rekor v2 and related components (SigningConfig 
 * cosign >= 2.6.0 (only for some code paths?)
 * sigstore-go >= 1.1
 
-If you want your client included here, file an issue in in terraform-modules -- or make a PR to [Clients dashboard](https://github.com/sigstore/terraform-modules/blob/365b64fab6d05030a4d354fe62e90c473af85a44/gcp/modules/monitoring/infra/clients.json).
+If you want another client included here, file an issue in in terraform-modules -- or make a PR to [Clients dashboard](https://github.com/sigstore/terraform-modules/blob/365b64fab6d05030a4d354fe62e90c473af85a44/gcp/modules/monitoring/infra/clients.json).
 
 ## Caveats
 

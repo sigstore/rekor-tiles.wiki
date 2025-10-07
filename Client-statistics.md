@@ -8,6 +8,8 @@ Client versions known to support rekor v2 and related components (SigningConfig 
 * cosign >= 2.6.0 (only for some code paths?)
 * sigstore-go >= 1.1
 
+If you want your client included here, file an issue in in terraform-modules -- or make a PR to [Clients dashboard](https://github.com/sigstore/terraform-modules/blob/365b64fab6d05030a4d354fe62e90c473af85a44/gcp/modules/monitoring/infra/clients.json).
+
 ## Caveats
 
 These graphs are based on parsing the user-agent header from requests to `timestamp.json` in the TUF repository. The assumption here is that clients (whether signing or verifying) make that request when starting up.
@@ -18,6 +20,12 @@ The graphs are useful but there are significant caveats:
 * Caching trusted root (so avoiding some TUF requests) could affect the results significantly
 
 ## Reports
+
+### Week 41
+<img width="50%"  src="https://github.com/user-attachments/assets/eb44254c-bcfd-4bf5-a8fd-3521d3e0d387" /><img width="50%"  src="https://github.com/user-attachments/assets/4b10be97-1090-4678-97e6-1c250f4bea44" /><img width="50%"  src="https://github.com/user-attachments/assets/5af8fb0c-1dc2-46a8-b9aa-c4d8fd7f6e67" /><img width="50%" src="https://github.com/user-attachments/assets/6fd54b31-d443-49f2-9f40-08a2d2112dac" />
+
+* Fresh cosign release should now identify as sigstore-go 1.1.3: This is now visible in the sigstore-go version stats (1.1.3 is 20% of all sigstore-go traffic). The generic "Go-http-client" has not decreased measurably: it could still be from cosign, just a pinned version
+* sigstore-python 3.6.5 traffic (that is still 85% of all sigstore-python traffic) is likely largely from PyPI and the gh-action-pypi-publish GitHub action
 
 ### Week 40
 

@@ -21,6 +21,14 @@ The graphs are useful but there are significant caveats:
 
 ## Reports
 
+### Week 42
+
+<img width="50%" src="https://github.com/user-attachments/assets/e0026d39-3678-499f-8417-a1887f2a3f43" /><img width="50%" src="https://github.com/user-attachments/assets/fd55822d-7b17-4579-9beb-485ce0a0f1a9" /><img width="50%" src="https://github.com/user-attachments/assets/334a714e-e97c-41e4-9da8-e872eea92c61" /><img width="50%" src="https://github.com/user-attachments/assets/f7e185f6-61c2-450d-b1f7-2b023213bd70" />
+
+* sigstore-go 1.1.3 uptake looks pretty good (but has not made a dent in generic go-http-client)
+* sigstore-python has an interesting trend where the overall traffic is much lower now than 2 weeks ago
+* Just for comparison, rekor.sigstore.dev created 18M entries in the last week: this is a reminder that these numbers should not be used for the absolute numbers but to see trends.
+
 ### Week 41
 <img width="50%"  src="https://github.com/user-attachments/assets/eb44254c-bcfd-4bf5-a8fd-3521d3e0d387" /><img width="50%"  src="https://github.com/user-attachments/assets/4b10be97-1090-4678-97e6-1c250f4bea44" /><img width="50%"  src="https://github.com/user-attachments/assets/5af8fb0c-1dc2-46a8-b9aa-c4d8fd7f6e67" /><img width="50%" src="https://github.com/user-attachments/assets/6fd54b31-d443-49f2-9f40-08a2d2112dac" />
 

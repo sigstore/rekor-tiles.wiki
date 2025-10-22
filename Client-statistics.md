@@ -26,7 +26,7 @@ The graphs are useful but there are significant caveats:
 <img width="50%" src="https://github.com/user-attachments/assets/05519f99-b82f-4341-9930-dac024c4cb2a" /><img width="50%" src="https://github.com/user-attachments/assets/a4e56a4b-4d44-4bb2-aa8b-4bcaf51258a2" /><img width="50%" src="https://github.com/user-attachments/assets/d0bc595a-fba8-4cd9-b305-a872b36e2231" /><img width="50%" src="https://github.com/user-attachments/assets/25fdfd2f-d1ef-40bf-9c07-ae550a197b15" />
 
 * sigstore-go 1.1.3 uptake is now really taking off: it looks like ~15% of all golang based traffic is now sigstore-go 1.1.3 (note that versions 1.0.0-1.1.2 identify as "Go-http-client")
-* sigstore-python userbase is now overwhelmingly on 4.0.x releases (the sudden change supports the idea that usage comes largely from single or few sources). sigstore-python overall usage has returned from last weeks unexplained dip
+* sigstore-python userbase is now overwhelmingly on 4.x releases (the sudden change supports the idea that usage comes largely from single or few sources). sigstore-python overall usage has returned from last weeks unexplained dip
 
 ### Week 42
 

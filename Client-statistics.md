@@ -17,7 +17,7 @@ These graphs are based on parsing the user-agent header from requests to `timest
 The graphs are useful but there are significant caveats:
 * Majority of signing is done by clients that might not access the TUF repository (`chainguard-catalog-syncer`, `apko-builder`, `terraform-provider-cosign`): there are ~20M new entries in the Rekor logs every week
 * Likewise any verifying-at-scale is likely invisible to us as it can be done 99% offline by caching the TUF repository responses: e.g. PyPI is not going to access any Sigstore infrastructure when verifying an individual PyPI attestation
-* Client user agent bugs are common
+* Client user agent bugs are common (in particular cosign identifies as "Go-http-client" or "sigstore-go" depending on version)
 
 ## Reports
 

@@ -25,7 +25,7 @@ The graphs are useful but there are significant caveats:
 <img width="50%" src="https://github.com/user-attachments/assets/a6d845a4-9265-49ae-a77b-5dfde9293559" /><img width="50%" src="https://github.com/user-attachments/assets/49022c15-33e6-4da6-92a2-820ba097dab3" /><img width="50%" src="https://github.com/user-attachments/assets/13cb4a6a-5c8a-45c6-83de-4e6333c3860c" /><img width="50%" src="https://github.com/user-attachments/assets/b4363270-999b-4ad1-90f2-2d56042a9a8a" />
 
 * Number of requests total in past week was 15.7M so the floor estimate for _"rekor v2 compatible share"_ is now 26% (real number is likely larger as sigstore-go 1.1.0-1.1.2 identify as Go-http-client)
-* sigstore-go still seeing large growth (+1M this week) as cosign users upgrade
+* sigstore-go 1.1.3 still sees large growth (+1M this week) as cosign users upgrade
 * sigstore-python upgrade is now 98% complete
 
 ### Week 43

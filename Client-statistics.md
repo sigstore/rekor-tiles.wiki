@@ -21,7 +21,15 @@ The graphs are useful but there are significant caveats:
 
 ## Reports
 
+### Week 45
+
+<img width="50%" src="https://github.com/user-attachments/assets/13fdc46f-7302-4f61-8600-bd30a26f6f10" /><img width="50%" src="https://github.com/user-attachments/assets/cf491b56-48f1-4025-9248-140bf82617f7" /><img width="50%" src="https://github.com/user-attachments/assets/1fd18287-05dc-47f5-808d-a2142585bc6a" /><img width="50%" src="https://github.com/user-attachments/assets/4a54ec5c-8019-4cc1-9393-94098a25cc42" />
+
+* Nothing has meaningfully changed since since last week 
+* sigstore-java 2.0 is still a release candidate so traffic is minimal
+
 ### Week 44
+
 <img width="50%" src="https://github.com/user-attachments/assets/a6d845a4-9265-49ae-a77b-5dfde9293559" /><img width="50%" src="https://github.com/user-attachments/assets/49022c15-33e6-4da6-92a2-820ba097dab3" /><img width="50%" src="https://github.com/user-attachments/assets/13cb4a6a-5c8a-45c6-83de-4e6333c3860c" /><img width="50%" src="https://github.com/user-attachments/assets/b4363270-999b-4ad1-90f2-2d56042a9a8a" />
 
 * Number of requests total in past week was 15.7M so the floor estimate for _"rekor v2 compatible share"_ is now 26% (real number is likely larger as sigstore-go 1.1.0-1.1.2 identify as Go-http-client)

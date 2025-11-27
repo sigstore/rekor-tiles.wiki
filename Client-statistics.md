@@ -21,6 +21,13 @@ The graphs are useful but there are significant caveats:
 
 ## Reports
 
+### Week 47
+
+<img width="50%" src="https://github.com/user-attachments/assets/4ced9022-0f3a-49de-8eb7-471f138e0e8b" /><img width="50%" src="https://github.com/user-attachments/assets/3b20e490-a7e9-4993-8d04-8097226f057e" /><img width="50%" src="https://github.com/user-attachments/assets/78cc0f64-7a56-4100-8cba-b26621d54ae7" /><img width="50%" src="https://github.com/user-attachments/assets/83a18c0e-d9af-4d2e-89a5-04583be2b820" />
+
+
+### Week 46
+
 ### Week 45
 
 <img width="50%" src="https://github.com/user-attachments/assets/13fdc46f-7302-4f61-8600-bd30a26f6f10" /><img width="50%" src="https://github.com/user-attachments/assets/cf491b56-48f1-4025-9248-140bf82617f7" /><img width="50%" src="https://github.com/user-attachments/assets/1fd18287-05dc-47f5-808d-a2142585bc6a" /><img width="50%" src="https://github.com/user-attachments/assets/4a54ec5c-8019-4cc1-9393-94098a25cc42" />

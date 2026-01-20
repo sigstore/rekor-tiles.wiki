@@ -21,21 +21,28 @@ The graphs are useful but there are significant caveats:
 
 ## Reports
 
-### Week 47
+### Week 4, 2026
+
+<img width="50%" src="https://github.com/user-attachments/assets/11ff8990-16e5-4c1c-80a6-312c40277362" /><img width="50%" src="https://github.com/user-attachments/assets/383cf71a-d148-4584-b9d9-bd4c482eac6b" /><img width="50%" src="https://github.com/user-attachments/assets/c3802448-972b-4378-a4c6-8e7210510d63" /><img width="50%" src="https://github.com/user-attachments/assets/85118da9-c0be-4038-9bc9-072c3d5236ce" />
+
+* long break since last snapshot
+* go ecosystem (and as a result sigstore as a whole) is still firmly using older code: 10M requests out of 16M were from go-http-client. Most of those are likely older cosign. This fraction is smaller than it was a month ago but only marginally so.
+* sigstore-go is still getting new users but slower now (~1M+ per month): I think we can't expect this accelerate without new incentives
+* python seems to have stabilized at 80%+ v2 compatible
+
+
+### Week 47, 2025
 
 <img width="50%" src="https://github.com/user-attachments/assets/4ced9022-0f3a-49de-8eb7-471f138e0e8b" /><img width="50%" src="https://github.com/user-attachments/assets/3b20e490-a7e9-4993-8d04-8097226f057e" /><img width="50%" src="https://github.com/user-attachments/assets/78cc0f64-7a56-4100-8cba-b26621d54ae7" /><img width="50%" src="https://github.com/user-attachments/assets/83a18c0e-d9af-4d2e-89a5-04583be2b820" />
 
-
-### Week 46
-
-### Week 45
+### Week 45, 2025
 
 <img width="50%" src="https://github.com/user-attachments/assets/13fdc46f-7302-4f61-8600-bd30a26f6f10" /><img width="50%" src="https://github.com/user-attachments/assets/cf491b56-48f1-4025-9248-140bf82617f7" /><img width="50%" src="https://github.com/user-attachments/assets/1fd18287-05dc-47f5-808d-a2142585bc6a" /><img width="50%" src="https://github.com/user-attachments/assets/4a54ec5c-8019-4cc1-9393-94098a25cc42" />
 
 * Nothing has meaningfully changed since since last week 
 * sigstore-java 2.0 is still a release candidate so traffic is minimal
 
-### Week 44
+### Week 44, 2025
 
 <img width="50%" src="https://github.com/user-attachments/assets/a6d845a4-9265-49ae-a77b-5dfde9293559" /><img width="50%" src="https://github.com/user-attachments/assets/49022c15-33e6-4da6-92a2-820ba097dab3" /><img width="50%" src="https://github.com/user-attachments/assets/13cb4a6a-5c8a-45c6-83de-4e6333c3860c" /><img width="50%" src="https://github.com/user-attachments/assets/b4363270-999b-4ad1-90f2-2d56042a9a8a" />
 
@@ -43,7 +50,7 @@ The graphs are useful but there are significant caveats:
 * sigstore-go 1.1.3 still sees large growth (+1M this week) as cosign users upgrade. 24% of all golang traffic is now sigstore-go 1.1.3
 * sigstore-python upgrade is now 98% complete
 
-### Week 43
+### Week 43, 2025
 
 <img width="50%" src="https://github.com/user-attachments/assets/05519f99-b82f-4341-9930-dac024c4cb2a" /><img width="50%" src="https://github.com/user-attachments/assets/a4e56a4b-4d44-4bb2-aa8b-4bcaf51258a2" /><img width="50%" src="https://github.com/user-attachments/assets/d0bc595a-fba8-4cd9-b305-a872b36e2231" /><img width="50%" src="https://github.com/user-attachments/assets/25fdfd2f-d1ef-40bf-9c07-ae550a197b15" />
 
@@ -51,7 +58,7 @@ The graphs are useful but there are significant caveats:
 * sigstore-go 1.1.3 uptake is now really taking off: it looks like ~18% of all golang based traffic is now sigstore-go 1.1.3 (note that versions 1.0.0-1.1.2 identify as "Go-http-client")
 * sigstore-python userbase is now overwhelmingly on 4.x releases (the sudden change supports the idea that usage comes largely from single or few sources). sigstore-python overall usage has returned from last weeks unexplained dip
 
-### Week 42
+### Week 42, 2025
 
 <img width="50%" src="https://github.com/user-attachments/assets/e0026d39-3678-499f-8417-a1887f2a3f43" /><img width="50%" src="https://github.com/user-attachments/assets/fd55822d-7b17-4579-9beb-485ce0a0f1a9" /><img width="50%" src="https://github.com/user-attachments/assets/334a714e-e97c-41e4-9da8-e872eea92c61" /><img width="50%" src="https://github.com/user-attachments/assets/f7e185f6-61c2-450d-b1f7-2b023213bd70" />
 
@@ -59,13 +66,14 @@ The graphs are useful but there are significant caveats:
 * sigstore-python has an interesting trend where the overall traffic is much lower now than it was 2 weeks ago
 * Just for comparison, rekor.sigstore.dev created 18M entries in the last week: this is a reminder that these numbers should not be used for the absolute numbers but to see trends.
 
-### Week 41
+### Week 41, 2025
+
 <img width="50%"  src="https://github.com/user-attachments/assets/eb44254c-bcfd-4bf5-a8fd-3521d3e0d387" /><img width="50%"  src="https://github.com/user-attachments/assets/4b10be97-1090-4678-97e6-1c250f4bea44" /><img width="50%"  src="https://github.com/user-attachments/assets/5af8fb0c-1dc2-46a8-b9aa-c4d8fd7f6e67" /><img width="50%" src="https://github.com/user-attachments/assets/6fd54b31-d443-49f2-9f40-08a2d2112dac" />
 
 * Fresh cosign release should now identify as sigstore-go 1.1.3: This is now visible in the sigstore-go version stats (1.1.3 is 20% of all sigstore-go traffic). The generic "Go-http-client" has not decreased measurably: it could still be from cosign, just a pinned version
 * sigstore-python 3.6.5 traffic (that is still 85% of all sigstore-python traffic) is likely largely from PyPI and the gh-action-pypi-publish GitHub action
 
-### Week 40
+### Week 40, 2025
 
 <img width="50%" src="https://github.com/user-attachments/assets/d0f63ba5-f381-4c7f-8061-515b10e6b3dd" /><img width="50%" src="https://github.com/user-attachments/assets/0b93b6d4-59af-4a50-8ec9-b06245b1fd89" /><img width="50%" src="https://github.com/user-attachments/assets/d30b3420-3b6b-4135-9422-f2482195ef0b" /><img width="50%" src="https://github.com/user-attachments/assets/de208105-3518-441c-8702-bd2d7402c175" />
 

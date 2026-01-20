@@ -26,7 +26,8 @@ The graphs are useful but there are significant caveats:
 <img width="50%" src="https://github.com/user-attachments/assets/11ff8990-16e5-4c1c-80a6-312c40277362" /><img width="50%" src="https://github.com/user-attachments/assets/383cf71a-d148-4584-b9d9-bd4c482eac6b" /><img width="50%" src="https://github.com/user-attachments/assets/c3802448-972b-4378-a4c6-8e7210510d63" /><img width="50%" src="https://github.com/user-attachments/assets/85118da9-c0be-4038-9bc9-072c3d5236ce" />
 
 * long break since last snapshot
-* go ecosystem (and as a result sigstore as a whole) is still firmly using older code: 10M requests out of 16M were from go-http-client. Most of those are likely older cosign. This fraction is smaller than it was a month ago but only marginally so.
+* 40% of traffic is now known to be rekor 2 compatible, an increase of 35 points in the 4 months of book keeping 
+* go ecosystem (and as a result sigstore as a whole) is still using a lot of older code: 10M requests out of 16M were from `go-http-client`. Most of those are likely older cosign. This fraction is smaller than it was a month ago but only marginally so.
 * sigstore-go is still getting new users but slower now (~1M+ per month): I think we can't expect this accelerate without new incentives
 * python seems to have stabilized at 80%+ v2 compatible
 

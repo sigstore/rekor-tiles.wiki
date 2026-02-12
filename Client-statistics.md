@@ -21,6 +21,11 @@ The graphs are useful but there are significant caveats:
 
 ## Reports
 
+### Week 7, 2026
+
+<img width="50%" src="https://github.com/user-attachments/assets/2160eb45-a461-483c-a151-2dfd593ccaa8" /><img width="50%" src="https://github.com/user-attachments/assets/b7f9193c-8b7e-4218-a4ce-a1b3e5c4c61d" /><img width="50%" src="https://github.com/user-attachments/assets/bff6f99d-8fc9-4a76-b615-05b3dc0d3f71" /><img width="50%" src="https://github.com/user-attachments/assets/5073c2b2-2878-49d8-8213-bbb88a2737ff" />
+
+
 ### Week 4, 2026
 
 <img width="50%" src="https://github.com/user-attachments/assets/11ff8990-16e5-4c1c-80a6-312c40277362" /><img width="50%" src="https://github.com/user-attachments/assets/383cf71a-d148-4584-b9d9-bd4c482eac6b" /><img width="50%" src="https://github.com/user-attachments/assets/c3802448-972b-4378-a4c6-8e7210510d63" /><img width="50%" src="https://github.com/user-attachments/assets/85118da9-c0be-4038-9bc9-072c3d5236ce" />
